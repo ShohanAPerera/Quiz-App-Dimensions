@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">QuizApp</string>
+    <string name="app_name">Seeker</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="no_perspectives_found">No perspectives found</string>
+    <string name="take_quiz_to_see_perspectives">Take a quiz to see your perspectives</string>
+    <string name="explore_quizzes">Explore Quizzes</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="check_connection_and_try_again">Check your connection and try again</string>
+    <string name="retry">Retry</string>
+    <string name="add_perspective">Add Perspective</string>
+    <string name="quiz_icon">Quiz icon</string>
 </resources>

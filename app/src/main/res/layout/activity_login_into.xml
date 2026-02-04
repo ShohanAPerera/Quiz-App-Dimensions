@@ -4,6 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/toolbar_gradient"
     tools:context=".activities.LoginIntro">
 
     <TextView
@@ -11,6 +12,7 @@
         style="@style/TextAppearance.AppCompat.Subhead"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:textColor="@color/background"
         android:textAlignment="center"
         android:text="Isn’t life a collection of weird quizzes with \n no answers to half the questions"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -23,7 +25,8 @@
         style="@style/TextAppearance.AppCompat.Headline"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Welcome To Quiz Master"
+        android:textColor="@color/background"
+        android:text="Welcome To Seeker"
         android:layout_marginBottom="16dp"
         app:layout_constraintBottom_toTopOf="@+id/txtLoginSubHeader"
         app:layout_constraintEnd_toEndOf="parent"

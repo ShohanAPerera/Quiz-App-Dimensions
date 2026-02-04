@@ -8,5 +8,5 @@ data class Question(
     var option4: String = "",
     var option5: String = "",
     var answer: String = "",
-    var userAnswer: String = ""
+    var userAnswer: String = "" // Add this field to track user's selection
 )
